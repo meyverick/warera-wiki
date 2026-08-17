@@ -6,7 +6,6 @@
 
 **The Comprehensive Community Encyclopedia for [WarEra](https://warera.io)**
 
-[![Wiki](https://img.shields.io/badge/GitHub-Wiki-blue?style=flat-square&logo=github)](https://github.com/meyverick/warera-wiki/wiki)
 [![Game](https://img.shields.io/badge/Play-WarEra.io-orange?style=flat-square)](https://warera.io)
 [![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/ynJXS6dSxc)
 
@@ -19,8 +18,6 @@
 Welcome to the **WarEra Wiki**, the central encyclopedia and knowledge base for the browser-based grand strategy MMO **[WarEra](https://warera.io)**. 
 
 Whether you are leading national armies, managing vast corporate manufacturing empires, orchestrating geopolitical alliances, or trading commodities across global borders, this wiki provides the formulas, tables, and strategies you need to dominate the world stage.
-
-👉 **[Browse the Interactive GitHub Wiki](https://github.com/meyverick/warera-wiki/wiki)**
 
 ---
 
