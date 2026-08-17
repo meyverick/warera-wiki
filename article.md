@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Article"
 description: ""
-path: "article"
-source_url: "https://warera.wiki/en/article"
-created_at: "2026-07-17T15:47:37.934Z"
-updated_at: "2026-07-18T18:38:06.942Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T18:38:06.942Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/article"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Article

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: EquipmentReference
 title: "Boots"
 description: ""
-path: "equipment/boots"
-source_url: "https://warera.wiki/en/equipment/boots"
-created_at: "2026-07-17T18:20:59.781Z"
-updated_at: "2026-07-17T18:21:01.420Z"
+tags: [warera, wiki, equipment, combat, crafting]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T18:21:01.420Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/equipment/boots"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Boots

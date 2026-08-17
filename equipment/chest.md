@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: EquipmentReference
 title: "Chest"
 description: ""
-path: "equipment/chest"
-source_url: "https://warera.wiki/en/equipment/chest"
-created_at: "2026-07-17T18:27:43.331Z"
-updated_at: "2026-07-17T18:27:44.731Z"
+tags: [warera, wiki, equipment, combat, crafting]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T18:27:44.731Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/equipment/chest"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Chest

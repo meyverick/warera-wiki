@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Military Rank"
 description: ""
-path: "military-rank"
-source_url: "https://warera.wiki/en/military-rank"
-created_at: "2026-01-09T15:41:51.800Z"
-updated_at: "2026-01-09T15:41:54.130Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-01-09T15:41:54.130Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/military-rank"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Military Rank

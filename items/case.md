@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Case"
 description: "A case is a marketable item, and an openable container."
-path: "items/case"
-source_url: "https://warera.wiki/en/items/case"
-created_at: "2025-08-07T21:12:55.840Z"
-updated_at: "2026-07-18T10:00:52.161Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T10:00:52.161Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/case"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Case

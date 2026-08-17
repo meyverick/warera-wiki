@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Petroleum"
 description: "Petroleum is a marketable item and a raw material, used to make Oil"
-path: "items/petroleum"
-source_url: "https://warera.wiki/en/items/petroleum"
-created_at: "2025-07-15T14:02:09.712Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/petroleum"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Petroleum

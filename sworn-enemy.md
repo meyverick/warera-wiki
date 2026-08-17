@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Sworn Enemy"
 description: ""
-path: "sworn-enemy"
-source_url: "https://warera.wiki/en/sworn-enemy"
-created_at: "2026-07-17T11:04:16.554Z"
-updated_at: "2026-07-17T11:07:08.356Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T11:07:08.356Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/sworn-enemy"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Sworn Enemy

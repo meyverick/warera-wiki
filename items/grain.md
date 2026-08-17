@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Grain"
 description: "Grain is a marketable item and a raw material, used to make Bread"
-path: "items/grain"
-source_url: "https://warera.wiki/en/items/grain"
-created_at: "2025-07-14T16:03:03.086Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/grain"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Grain

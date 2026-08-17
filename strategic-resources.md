@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Strategic Resources"
 description: ""
-path: "strategic-resources"
-source_url: "https://warera.wiki/en/strategic-resources"
-created_at: "2026-07-21T11:58:36.709Z"
-updated_at: "2026-07-22T18:16:43.266Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-22T18:16:43.266Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/strategic-resources"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Strategic Resources

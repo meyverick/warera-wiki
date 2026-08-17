@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Battle"
 description: "A battle is a fight between two countries over a region"
-path: "battle"
-source_url: "https://warera.wiki/en/battle"
-created_at: "2025-07-20T19:39:43.701Z"
-updated_at: "2026-07-17T16:37:02.078Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T16:37:02.078Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/battle"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Battle

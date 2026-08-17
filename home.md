@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "WarEra.Wiki Homepage"
 description: ""
-path: "home"
-source_url: "https://warera.wiki/en/home"
-created_at: "2025-07-13T17:13:04.981Z"
-updated_at: "2026-07-21T12:23:13.097Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-21T12:23:13.097Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/home"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Welcome to WarEra.Wiki

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Slovenia"
 description: "Slovenia is a country in Eastern Europe."
-path: "country/Slovenia"
-source_url: "https://warera.wiki/en/country/Slovenia"
-created_at: "2025-07-20T20:22:31.837Z"
-updated_at: "2025-07-20T20:22:33.428Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-20T20:22:33.428Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Slovenia"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Slovenia
@@ -13,7 +20,18 @@ Slovenia
 
 ![Slovenia Flag](https://flagcdn.com/h120/si.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Slovenian Littoral</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">3</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">10.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">3.3</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Plains, Forest</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Moderate</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="gold" src="https://warera.wiki/strategic-resources/gold.png"><small style="font-size: 11px;">Gold</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Slovenian Littoral |
+| Starting Regions | 3 |
+| Total Development | 10.0 |
+| Average Development | 3.3 |
+| Primary Biomes | Plains, Forest |
+| Climate Zones | Moderate |
+| Strategic Resources | 1 region  
+\[gold\] Gold
+
+ |
 
 **Slovenia** is a [country](/country) in Eastern Europe in the WarEra world that began with 3 starting regions and Slovenian Littoral as its capital. The country encompasses diverse territories with a total development level of 10.0.
 

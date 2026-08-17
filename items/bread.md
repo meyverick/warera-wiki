@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Bread"
 description: "Bread is a marketable item, a processed material, and a food source used to restore health"
-path: "items/bread"
-source_url: "https://warera.wiki/en/items/bread"
-created_at: "2025-07-25T22:17:41.758Z"
-updated_at: "2026-07-18T09:51:26.843Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T09:51:26.843Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/bread"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Bread

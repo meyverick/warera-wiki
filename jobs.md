@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Jobs"
 description: ""
-path: "jobs"
-source_url: "https://warera.wiki/en/jobs"
-created_at: "2026-07-26T22:54:39.145Z"
-updated_at: "2026-08-12T11:41:35.483Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-12T11:41:35.483Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/jobs"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Jobs

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Military Unit"
 description: "Military Units allow players to boost damage as a group"
-path: "military-unit"
-source_url: "https://warera.wiki/en/military-unit"
-created_at: "2025-11-22T17:23:36.826Z"
-updated_at: "2026-07-24T17:09:21.372Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-24T17:09:21.372Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/military-unit"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Military Unit

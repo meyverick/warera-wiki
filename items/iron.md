@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Iron"
 description: "Iron is a marketable item and a raw material, used to make Steel"
-path: "items/iron"
-source_url: "https://warera.wiki/en/items/iron"
-created_at: "2025-07-14T09:28:43.158Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/iron"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Iron

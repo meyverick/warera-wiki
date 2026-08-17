@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: EquipmentReference
 title: "Helmet"
 description: ""
-path: "equipment/helmet"
-source_url: "https://warera.wiki/en/equipment/helmet"
-created_at: "2026-07-17T17:51:26.469Z"
-updated_at: "2026-07-17T17:51:27.997Z"
+tags: [warera, wiki, equipment, combat, crafting]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:51:27.997Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/equipment/helmet"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Helmet

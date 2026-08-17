@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Civil War"
 description: ""
-path: "civil-war"
-source_url: "https://warera.wiki/en/civil-war"
-created_at: "2026-07-23T22:43:15.626Z"
-updated_at: "2026-08-10T14:05:06.973Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-10T14:05:06.973Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/civil-war"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Civil War

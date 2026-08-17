@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: EquipmentReference
 title: "Gloves"
 description: ""
-path: "equipment/gloves"
-source_url: "https://warera.wiki/en/equipment/gloves"
-created_at: "2026-07-17T18:04:25.958Z"
-updated_at: "2026-08-06T21:33:50.063Z"
+tags: [warera, wiki, equipment, combat, crafting]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-06T21:33:50.063Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/equipment/gloves"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Gloves

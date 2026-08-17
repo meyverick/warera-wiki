@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Experience (XP)"
 description: "XP and levels are the main progression mechanic of the game"
-path: "experience-xp"
-source_url: "https://warera.wiki/en/experience-xp"
-created_at: "2025-08-27T17:22:28.882Z"
-updated_at: "2026-02-01T17:14:47.915Z"
+tags: [warera, wiki, character, progression]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-02-01T17:14:47.915Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/experience-xp"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Experience & Levels

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Country"
 description: ""
-path: "country"
-source_url: "https://warera.wiki/en/country"
-created_at: "2025-07-15T13:18:19.748Z"
-updated_at: "2026-08-12T14:37:01.274Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-12T14:37:01.274Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Country

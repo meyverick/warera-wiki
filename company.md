@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Company"
 description: "Companies allow players to produce items"
-path: "company"
-source_url: "https://warera.wiki/en/company"
-created_at: "2025-07-14T16:58:33.932Z"
-updated_at: "2026-03-15T17:24:58.661Z"
+tags: [warera, wiki, economy, market]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-03-15T17:24:58.661Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/company"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Company
@@ -32,13 +39,21 @@ The components can be upgraded by investing [Steel](/items/steel) in them. A com
 
 The Automated Engine of a Company produces a number of Production Points (PP) per hour by itself, without consuming any player stats or currency. It has 7 levels, for a maximum of 7 PP/h.
 
-<table><tbody><tr><td><strong>Level</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td><strong>Steel required</strong></td><td>0</td><td>20</td><td>40</td><td>80</td><td>160</td><td>320</td><td>640</td></tr><tr><td><strong>PP/h</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| **Level** | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| **Steel required** | 0 | 20 | 40 | 80 | 160 | 320 | 640 |
+| **PP/h** | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 
 ###### Storage
 
 The Storage of a Company controls how many Production Points (PP) can be stored inside the company before it's full. When Storage is full, a company is unable to produce any more PPs, until the owner hits “Produce” and consumes the stored PPs to produce items. It has 7 levels, for a maximum of 1400 PPs stored.
 
-<table><tbody><tr><td><strong>Level</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td><strong>Steel required</strong></td><td>0</td><td>10</td><td>20</td><td>40</td><td>80</td><td>160</td><td>320</td></tr><tr><td><strong>PP stored</strong></td><td>200</td><td>400</td><td>600</td><td>800</td><td>1000</td><td>1200</td><td>1400</td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| **Level** | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| **Steel required** | 0 | 10 | 20 | 40 | 80 | 160 | 320 |
+| **PP stored** | 200 | 400 | 600 | 800 | 1000 | 1200 | 1400 |
 
 ###### Production and Recipes
 
@@ -61,7 +76,20 @@ The owner can hit “Produce” on the company's menu to consume all possible co
 
 Raw Materials are produced from PPs alone, while Processed Materials are produced from PPs and raw materials.
 
-<table><tbody><tr><td><strong>Target item&nbsp;</strong><br><strong>(1x)</strong></td><td>Grain</td><td>Limestone</td><td>Lead</td><td>Petroleum</td><td>Mysterious&nbsp;<br>Plant</td><td>Iron</td><td>Livestock</td><td>Fish</td><td>Steel</td><td>Concrete</td><td>Oil</td><td>Bread</td><td>Steak</td><td>Cooked&nbsp;<br>Fish</td><td>Light&nbsp;<br>Ammo</td><td>Ammo</td><td>Heavy&nbsp;<br>Ammo</td><td>Pill</td></tr><tr><td><strong>Consumed&nbsp;</strong><br><strong>PP</strong></td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>20</td><td>40</td><td>10</td><td>10</td><td>1</td><td>10</td><td>20</td><td>40</td><td>1</td><td>4</td><td>16</td><td>200</td></tr><tr><td><strong>Consumed&nbsp;</strong><br><strong>item</strong></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>10 Iron</td><td>10 Limestone</td><td>1 Petroleum</td><td>10 Grain</td><td>1 Livestock</td><td>1 Fish</td><td>1 Lead</td><td>4 Lead</td><td>16 Lead</td><td>200 Mysterious Plant</td></tr><tr><td><strong>Total PPs to&nbsp;</strong><br><strong>fully produce</strong></td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>20</td><td>40</td><td>20</td><td>20</td><td>2</td><td>20</td><td>40</td><td>80&nbsp;</td><td>2</td><td>8</td><td>32</td><td>400</td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| **Target item**   
+**(1x)** | Grain | Limestone | Lead | Petroleum | Mysterious   
+Plant | Iron | Livestock | Fish | Steel | Concrete | Oil | Bread | Steak | Cooked   
+Fish | Light   
+Ammo | Ammo | Heavy   
+Ammo | Pill |
+| **Consumed**   
+**PP** | 1 | 1 | 1 | 1 | 1 | 1 | 20 | 40 | 10 | 10 | 1 | 10 | 20 | 40 | 1 | 4 | 16 | 200 |
+| **Consumed**   
+**item** | \- | \- | \- | \- | \- | \- | \- | \- | 10 Iron | 10 Limestone | 1 Petroleum | 10 Grain | 1 Livestock | 1 Fish | 1 Lead | 4 Lead | 16 Lead | 200 Mysterious Plant |
+| **Total PPs to**   
+**fully produce** | 1 | 1 | 1 | 1 | 1 | 1 | 20 | 40 | 20 | 20 | 2 | 20 | 40 | 80  | 2 | 8 | 32 | 400 |
 
 ## Production Bonus (Country, Deposit)
 

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Turkmenistan"
 description: "Turkmenistan is a country in Central Asia."
-path: "country/Turkmenistan"
-source_url: "https://warera.wiki/en/country/Turkmenistan"
-created_at: "2025-07-19T19:41:09.535Z"
-updated_at: "2025-07-19T19:41:11.038Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-19T19:41:11.038Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Turkmenistan"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Turkmenistan
@@ -13,7 +20,18 @@ Turkmenistan
 
 ![Turkmenistan Flag](https://flagcdn.com/h120/tm.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Ashgabat</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">5</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">1.6</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Desert</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Arid</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="uranium" src="https://warera.wiki/strategic-resources/uranium.png"><small style="font-size: 11px;">Uranium</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Ashgabat |
+| Starting Regions | 5 |
+| Total Development | 8.0 |
+| Average Development | 1.6 |
+| Primary Biomes | Desert |
+| Climate Zones | Arid |
+| Strategic Resources | 1 region  
+\[uranium\] Uranium
+
+ |
 
 **Turkmenistan** is a [country](/country) in Central Asia in the WarEra world that began with 5 starting regions and Ashgabat as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Political Parties"
 description: ""
-path: "political-party"
-source_url: "https://warera.wiki/en/political-party"
-created_at: "2026-07-17T14:51:08.652Z"
-updated_at: "2026-07-18T08:24:43.407Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T08:24:43.407Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/political-party"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Political Parties

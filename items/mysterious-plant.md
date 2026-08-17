@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Mysterious Plant"
 description: "Mysterious Plant is a marketable item and a raw material, used to make Pills"
-path: "items/mysterious-plant"
-source_url: "https://warera.wiki/en/items/mysterious-plant"
-created_at: "2025-07-14T15:54:37.866Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/mysterious-plant"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Mysterious Plant

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Steel"
 description: "Steel is a marketable item and a processed material, used to upgrade companies, building, and more"
-path: "items/steel"
-source_url: "https://warera.wiki/en/items/steel"
-created_at: "2025-07-14T10:11:02.462Z"
-updated_at: "2026-07-21T05:26:19.838Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-21T05:26:19.838Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/steel"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Steel

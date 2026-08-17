@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Vanuatu"
 description: "Vanuatu is a country in Oceania."
-path: "country/Vanuatu"
-source_url: "https://warera.wiki/en/country/Vanuatu"
-created_at: "2025-07-19T19:28:23.318Z"
-updated_at: "2025-07-19T19:28:24.802Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-19T19:28:24.802Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Vanuatu"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Vanuatu
@@ -13,7 +20,18 @@ Vanuatu
 
 ![Vanuatu Flag](https://flagcdn.com/h120/vu.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Vanuatu</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">1</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Jungle</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Tropical</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="coal" src="https://warera.wiki/strategic-resources/coal.png"><small style="font-size: 11px;">Coal</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Vanuatu |
+| Starting Regions | 1 |
+| Total Development | 8.0 |
+| Average Development | 8.0 |
+| Primary Biomes | Jungle |
+| Climate Zones | Tropical |
+| Strategic Resources | 1 region  
+\[coal\] Coal
+
+ |
 
 **Vanuatu** is a [country](/country) in Oceania in the WarEra world that began with 1 starting regions and Vanuatu as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

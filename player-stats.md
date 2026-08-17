@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Player Stats"
 description: ""
-path: "player-stats"
-source_url: "https://warera.wiki/en/player-stats"
-created_at: "2025-07-15T08:47:47.041Z"
-updated_at: "2026-07-17T13:30:22.459Z"
+tags: [warera, wiki, character, progression]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T13:30:22.459Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/player-stats"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Player Stats
@@ -44,7 +51,10 @@ Hunger is a player stat which determines if they are able to consume a food item
 
 Consuming a food item will decrease 1 Hunger, but will increase Health by an amount tied to the food item consumed as percentage of your max health
 
-<table><tbody><tr><td><strong>Food item</strong></td><td>Bread</td><td>Steak</td><td>Cooked Fish</td></tr><tr><td><strong>Health replenished</strong></td><td>10%</td><td>15%</td><td>20%</td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| **Food item** | Bread | Steak | Cooked Fish |
+| **Health replenished** | 10% | 15% | 20% |
 
 Therefore, it is more efficient (but more costly) to consume Cooked Fish, rather than Bread, for example, in order to maximize the amount of hits that a player is able to do.
 

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Law"
 description: "Laws are a game mechanic used by countries to take administrative actions"
-path: "law"
-source_url: "https://warera.wiki/en/law"
-created_at: "2025-08-10T16:00:05.113Z"
-updated_at: "2026-07-17T16:37:02.078Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T16:37:02.078Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/law"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Law

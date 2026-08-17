@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Limestone"
 description: "Limestone is a marketable item and a raw material, used to make Concrete"
-path: "items/limestone"
-source_url: "https://warera.wiki/en/items/limestone"
-created_at: "2025-07-15T14:04:55.694Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/limestone"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Limestone

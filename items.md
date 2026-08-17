@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Items"
 description: ""
-path: "items"
-source_url: "https://warera.wiki/en/items"
-created_at: "2025-07-14T14:50:13.664Z"
-updated_at: "2026-07-18T20:25:22.942Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T20:25:22.942Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Items

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Government"
 description: ""
-path: "government"
-source_url: "https://warera.wiki/en/government"
-created_at: "2026-07-23T23:16:39.361Z"
-updated_at: "2026-07-23T23:16:40.913Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-23T23:16:40.913Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/government"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Government

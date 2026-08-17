@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Congo"
 description: "Congo is a country in Central Africa."
-path: "country/Congo"
-source_url: "https://warera.wiki/en/country/Congo"
-created_at: "2025-07-19T18:53:06.400Z"
-updated_at: "2025-07-19T18:53:07.918Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-19T18:53:07.918Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Congo"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Congo
@@ -13,7 +20,18 @@ Congo
 
 ![Congo Flag](https://flagcdn.com/h120/cg.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Cuvette and Plateaux</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">3</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">2.7</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Jungle, Coastal</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Tropical</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="lithium" src="https://warera.wiki/strategic-resources/lithium.png"><small style="font-size: 11px;">Lithium</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Cuvette and Plateaux |
+| Starting Regions | 3 |
+| Total Development | 8.0 |
+| Average Development | 2.7 |
+| Primary Biomes | Jungle, Coastal |
+| Climate Zones | Tropical |
+| Strategic Resources | 1 region  
+\[lithium\] Lithium
+
+ |
 
 **Congo** is a [country](/country) in Central Africa in the WarEra world that began with 3 starting regions and Cuvette and Plateaux as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "War"
 description: ""
-path: "war"
-source_url: "https://warera.wiki/en/war"
-created_at: "2026-07-17T16:25:40.869Z"
-updated_at: "2026-07-21T07:52:08.093Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-21T07:52:08.093Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/war"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # War

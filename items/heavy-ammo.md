@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Heavy Ammo"
 description: "Heavy Ammo is a marketable item and a processed material, used as ammunition for weapons in combat"
-path: "items/heavy-ammo"
-source_url: "https://warera.wiki/en/items/heavy-ammo"
-created_at: "2025-07-16T18:15:23.721Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/heavy-ammo"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Heavy Ammo

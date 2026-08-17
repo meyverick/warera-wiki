@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Montenegro"
 description: "Montenegro is a country in Eastern Europe."
-path: "country/Montenegro"
-source_url: "https://warera.wiki/en/country/Montenegro"
-created_at: "2025-07-20T19:45:34.730Z"
-updated_at: "2025-07-20T19:45:36.402Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-20T19:45:36.402Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Montenegro"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Montenegro
@@ -13,7 +20,18 @@ Montenegro
 
 ![Montenegro Flag](https://flagcdn.com/h120/me.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Northern Montenegro</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">2</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">10.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">5.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Plains, Mountains</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Moderate</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="rareEarths" src="https://warera.wiki/strategic-resources/rareearths.png"><small style="font-size: 11px;">Rare Earths</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Northern Montenegro |
+| Starting Regions | 2 |
+| Total Development | 10.0 |
+| Average Development | 5.0 |
+| Primary Biomes | Plains, Mountains |
+| Climate Zones | Moderate |
+| Strategic Resources | 1 region  
+\[rareEarths\] Rare Earths
+
+ |
 
 **Montenegro** is a [country](/country) in Eastern Europe in the WarEra world that began with 2 starting regions and Northern Montenegro as its capital. The country encompasses diverse territories with a total development level of 10.0.
 

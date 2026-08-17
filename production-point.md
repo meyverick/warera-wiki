@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Production Point"
 description: ""
-path: "production-point"
-source_url: "https://warera.wiki/en/production-point"
-created_at: "2026-07-17T15:25:51.550Z"
-updated_at: "2026-07-17T15:26:03.141Z"
+tags: [warera, wiki, economy, market]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T15:26:03.141Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/production-point"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Production Points

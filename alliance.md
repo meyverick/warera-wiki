@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Alliance"
 description: ""
-path: "alliance"
-source_url: "https://warera.wiki/en/alliance"
-created_at: "2026-07-17T11:59:04.523Z"
-updated_at: "2026-07-19T15:41:56.319Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-19T15:41:56.319Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/alliance"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Alliance

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Trading Market"
 description: ""
-path: "trading-market"
-source_url: "https://warera.wiki/en/trading-market"
-created_at: "2026-07-17T17:15:28.606Z"
-updated_at: "2026-07-22T07:32:42.958Z"
+tags: [warera, wiki, economy, market]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-22T07:32:42.958Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/trading-market"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Trading Market

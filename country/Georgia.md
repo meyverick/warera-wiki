@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Georgia"
 description: "Georgia is a country on the border between Eastern Europe and West Asia."
-path: "country/Georgia"
-source_url: "https://warera.wiki/en/country/Georgia"
-created_at: "2025-07-19T20:25:09.901Z"
-updated_at: "2025-07-19T20:25:11.366Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-19T20:25:11.366Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Georgia"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Georgia
@@ -13,7 +20,18 @@ Georgia
 
 ![Georgia Flag](https://flagcdn.com/h120/ge.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Tbilisi</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">5</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">1.6</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Forest</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Moderate</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="rareEarths" src="https://warera.wiki/strategic-resources/rareearths.png"><small style="font-size: 11px;">Rare Earths</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Tbilisi |
+| Starting Regions | 5 |
+| Total Development | 8.0 |
+| Average Development | 1.6 |
+| Primary Biomes | Forest |
+| Climate Zones | Moderate |
+| Strategic Resources | 1 region  
+\[rareEarths\] Rare Earths
+
+ |
 
 **Georgia** is a [country](/country) on the border of Eastern Europe and West Asia in the WarEra world that began with 5 starting regions and Tbilisi as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

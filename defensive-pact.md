@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Defensive Pact"
 description: ""
-path: "defensive-pact"
-source_url: "https://warera.wiki/en/defensive-pact"
-created_at: "2026-07-18T20:36:03.077Z"
-updated_at: "2026-08-03T03:07:26.827Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-03T03:07:26.827Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/defensive-pact"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Defensive Pact

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Syria"
 description: "Syria"
-path: "country/Syria"
-source_url: "https://warera.wiki/en/country/Syria"
-created_at: "2025-07-20T20:29:13.136Z"
-updated_at: "2026-07-18T10:10:11.090Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T10:10:11.090Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Syria"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Syria
@@ -13,7 +20,14 @@ Syria
 
 ![Syria Flag](https://flagcdn.com/h120/sy.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Damascus</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">5</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">1.6</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Plains, Desert</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Arid, Moderate</td></tr><tr></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Damascus |
+| Starting Regions | 5 |
+| Total Development | 8.0 |
+| Average Development | 1.6 |
+| Primary Biomes | Plains, Desert |
+| Climate Zones | Arid, Moderate |
 
 **Syria** is a [country](/country) in the Middle East in the WarEra world that began with 5 starting regions and Damascus as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

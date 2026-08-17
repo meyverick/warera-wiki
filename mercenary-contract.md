@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Mercenary Contract"
 description: ""
-path: "mercenary-contract"
-source_url: "https://warera.wiki/en/mercenary-contract"
-created_at: "2026-08-04T20:40:35.050Z"
-updated_at: "2026-08-09T06:06:47.804Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-09T06:06:47.804Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/mercenary-contract"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Mercenary Contracts

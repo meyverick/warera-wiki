@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Country's Income & Taxes"
 description: ""
-path: "country-income"
-source_url: "https://warera.wiki/en/country-income"
-created_at: "2026-07-22T18:04:26.323Z"
-updated_at: "2026-08-12T19:26:37.779Z"
+tags: [warera, wiki, economy, market]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-12T19:26:37.779Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country-income"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Country Income & Taxes

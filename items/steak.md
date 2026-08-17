@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Steak"
 description: "Steak is a marketable item, a processed material, and a food source used to restore health"
-path: "items/steak"
-source_url: "https://warera.wiki/en/items/steak"
-created_at: "2025-07-25T22:20:11.779Z"
-updated_at: "2026-07-18T09:51:39.094Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T09:51:39.094Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/steak"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Steak

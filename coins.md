@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Coins"
 description: ""
-path: "coins"
-source_url: "https://warera.wiki/en/coins"
-created_at: "2026-07-17T15:09:32.310Z"
-updated_at: "2026-07-21T05:44:55.764Z"
+tags: [warera, wiki, economy, market]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-21T05:44:55.764Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/coins"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Coins

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Paper"
 description: ""
-path: "items/paper"
-source_url: "https://warera.wiki/en/items/paper"
-created_at: "2026-07-17T12:59:20.839Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/paper"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Paper

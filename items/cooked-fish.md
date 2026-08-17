@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Cooked Fish"
 description: "Cooked Fish is a marketable item, a processed material, and a food source used to restore health"
-path: "items/cooked-fish"
-source_url: "https://warera.wiki/en/items/cooked-fish"
-created_at: "2025-07-25T22:22:53.530Z"
-updated_at: "2026-07-18T09:51:50.148Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T09:51:50.148Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/cooked-fish"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Cooked Fish

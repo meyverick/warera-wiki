@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Skills"
 description: "Skills are used to increase effectiveness of certain actions."
-path: "skills"
-source_url: "https://warera.wiki/en/skills"
-created_at: "2025-07-21T11:41:44.786Z"
-updated_at: "2026-07-26T22:08:08.684Z"
+tags: [warera, wiki, character, progression]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-26T22:08:08.684Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/skills"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Skills

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Equipment Market"
 description: ""
-path: "equipment-market"
-source_url: "https://warera.wiki/en/equipment-market"
-created_at: "2026-07-17T17:24:51.027Z"
-updated_at: "2026-07-21T05:33:43.660Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-21T05:33:43.660Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/equipment-market"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Equipment Market

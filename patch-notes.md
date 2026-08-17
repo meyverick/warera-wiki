@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Patch Notes"
 description: "A history of all changes in all updates of the game"
-path: "patch-notes"
-source_url: "https://warera.wiki/en/patch-notes"
-created_at: "2025-08-26T15:17:16.260Z"
-updated_at: "2025-10-05T10:50:35.747Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-10-05T10:50:35.747Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/patch-notes"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Patch Notes

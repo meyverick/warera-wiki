@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Congress"
 description: ""
-path: "congress"
-source_url: "https://warera.wiki/en/congress"
-created_at: "2026-07-17T14:28:23.686Z"
-updated_at: "2026-07-18T19:33:58.554Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-18T19:33:58.554Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/congress"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Congress

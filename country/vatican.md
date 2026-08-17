@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Vatican"
 description: ""
-path: "country/vatican"
-source_url: "https://warera.wiki/en/country/vatican"
-created_at: "2026-08-12T11:51:06.113Z"
-updated_at: "2026-08-12T14:21:17.504Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-12T14:21:17.504Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/vatican"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Vatican

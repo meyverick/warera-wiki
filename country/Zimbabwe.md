@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: CountryDossier
 title: "Zimbabwe"
 description: "Zimbabwe is a country in Southern Africa."
-path: "country/Zimbabwe"
-source_url: "https://warera.wiki/en/country/Zimbabwe"
-created_at: "2025-07-19T19:21:28.857Z"
-updated_at: "2025-07-19T19:21:30.355Z"
+tags: [warera, wiki, geopolitics, country-dossier]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2025-07-19T19:21:30.355Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/country/Zimbabwe"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Zimbabwe
@@ -13,7 +20,18 @@ Zimbabwe
 
 ![Zimbabwe Flag](https://flagcdn.com/h120/zw.png)
 
-<table style="width: 100%; border-collapse: collapse; margin: 0; background: #2d2d30; color: #d4d4d4;"><tbody><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; width: 40%; border-right: 1px solid #555;">Capital</td><td style="padding: 8px; background: #2d2d30;">Western Mashonaland</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Starting Regions</td><td style="padding: 8px; background: #2d2d30;">3</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Total Development</td><td style="padding: 8px; background: #2d2d30;">8.0</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Average Development</td><td style="padding: 8px; background: #2d2d30;">2.7</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Primary Biomes</td><td style="padding: 8px; background: #2d2d30;">Mountains, Savanna</td></tr><tr style="border-bottom: 1px solid #444;"><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Climate Zones</td><td style="padding: 8px; background: #2d2d30;">Tropical</td></tr><tr><td style="background: #383838; padding: 8px; font-weight: bold; border-right: 1px solid #555;">Strategic Resources</td><td style="padding: 8px; background: #2d2d30;">1 region<br><div style="margin-top: 8px;"><div style="display: inline-block; text-align: center; margin: 4px; vertical-align: top;"><img style="width: 64px; height: 64px; display: block; margin: 0 auto 4px;" alt="diamonds" src="https://warera.wiki/strategic-resources/diamonds.png"><small style="font-size: 11px;">Diamonds</small></div></div></td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Capital | Western Mashonaland |
+| Starting Regions | 3 |
+| Total Development | 8.0 |
+| Average Development | 2.7 |
+| Primary Biomes | Mountains, Savanna |
+| Climate Zones | Tropical |
+| Strategic Resources | 1 region  
+\[diamonds\] Diamonds
+
+ |
 
 **Zimbabwe** is a [country](/country) in the South African region in the WarEra world that began with 3 starting regions and Western Mashonaland as its capital. The country encompasses diverse territories with a total development level of 8.0.
 

@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Referrals"
 description: ""
-path: "referrals"
-source_url: "https://warera.wiki/en/referrals"
-created_at: "2026-08-06T05:18:34.593Z"
-updated_at: "2026-08-06T05:18:36.063Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-06T05:18:36.063Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/referrals"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Referrals

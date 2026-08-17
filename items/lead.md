@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: ItemReference
 title: "Lead"
 description: "Lead is a marketable item and a raw material, used to make different ammo types"
-path: "items/lead"
-source_url: "https://warera.wiki/en/items/lead"
-created_at: "2025-07-14T15:40:19.021Z"
-updated_at: "2026-07-17T17:15:31.044Z"
+tags: [warera, wiki, items, economy, resources]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T17:15:31.044Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/items/lead"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Lead

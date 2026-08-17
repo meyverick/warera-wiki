@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Election"
 description: ""
-path: "election"
-source_url: "https://warera.wiki/en/election"
-created_at: "2026-07-17T14:15:02.799Z"
-updated_at: "2026-07-17T14:15:15.440Z"
+tags: [warera, wiki, politics, governance]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-17T14:15:15.440Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/election"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Election

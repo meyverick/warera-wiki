@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "Combat Stats"
 description: "A player's statistics related to their ability in battle"
-path: "combat-stats"
-source_url: "https://warera.wiki/en/combat-stats"
-created_at: "2025-07-15T18:25:31.017Z"
-updated_at: "2026-07-20T13:04:25.068Z"
+tags: [warera, wiki, military, combat]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-07-20T13:04:25.068Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/combat-stats"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Combat Stats
@@ -92,7 +99,10 @@ Example Combat Stat Values
 
 In the screenshot above, the player has the following stats:
 
-<table><tbody><tr><td>Stat</td><td>Attack</td><td>Precision</td><td>Crit Chance</td><td>Crit Damage</td><td>Armor</td><td>Dodge</td><td>Loot Chance</td></tr><tr><td>Value</td><td>276</td><td>69%</td><td>24%</td><td>59%</td><td>20%</td><td>10%</td><td>30%</td></tr></tbody></table>
+| Property | Details |
+| --- | --- |
+| Stat | Attack | Precision | Crit Chance | Crit Damage | Armor | Dodge | Loot Chance |
+| Value | 276 | 69% | 24% | 59% | 20% | 10% | 30% |
 
 This means that:
 

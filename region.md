@@ -1,10 +1,17 @@
 ---
+okf_version: "0.2"
+type: GameTopic
 title: "regions"
 description: ""
-path: "region"
-source_url: "https://warera.wiki/en/region"
-created_at: "2026-07-17T16:36:59.441Z"
-updated_at: "2026-08-12T14:07:07.555Z"
+tags: [warera, wiki, game-mechanics]
+generated:
+  by: process:extract_wiki.mjs
+  at: "2026-08-12T14:07:07.555Z"
+sources:
+  - id: warera-wiki-upstream
+    resource: "https://warera.wiki/en/region"
+status: stable
+stale_after: "2027-01-01"
 ---
 
 # Region
