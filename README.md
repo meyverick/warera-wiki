@@ -21,7 +21,16 @@ Whether you are leading national armies, managing vast corporate manufacturing e
 
 ---
 
-## 📚 Encyclopedia Index
+## 📚 Master Catalog & Indices
+
+- **[📑 Master Index](./index.md)**: Complete catalog of all 235 topics, guides, and references.
+- **[🌍 Countries Catalog](./country/index.md)**: Alphabetical directory of all 194 national dossiers.
+- **[🛡️ Equipment Catalog](./equipment/index.md)**: Weapons, body armor, helmets, boots, and gloves.
+- **[📦 Items & Commodities Catalog](./items/index.md)**: Raw materials, refined metals, munitions, and provisions.
+
+---
+
+## 📖 Core Game Guides
 
 ### ⚔️ Warfare & Military
 - **[Combat Mechanics & Stats](./combat-stats.md)**: Formulas for attack power, defense, armor penetration, precision, and critical hits.
